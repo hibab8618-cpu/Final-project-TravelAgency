@@ -79,14 +79,4 @@ To show a name instead of an id (e.g. the customer name in the bookings grid) we
 
 ---
 
-## 5. Course features used
 
-| Week | Feature in this project |
-|---|---|
-| 2–3 | Controls, events, `MessageBox`, `MessageBoxButtons.YesNo` |
-| 5 | Classes, properties, constructors (`PaymentsForm(int bookingId)`), `this.` |
-| 6 | Validation: `string.IsNullOrWhiteSpace`, `Length`, `Contains("@")`, `ErrorProvider`, try / catch |
-| 7 | Several forms, `ShowDialog`, `DialogResult`, static class to share data (`Session`) |
-| 9 | MenuStrip, StatusStrip, Timer, GroupBox, RadioButton, NumericUpDown, DateTimePicker |
-| 10–11 | SQLite, `using var con`, parameters, `ExecuteReader / ExecuteScalar / ExecuteNonQuery`, FK, CHECK, transaction (Commit / Rollback), DataGridView + `SelectionChanged`, Paint / `e.Graphics` chart |
-| 13 | Password hashing with SHA-256 (project checklist) |
